@@ -4,7 +4,7 @@ I use AI to build real things in a small shop: training films, circuit boards, a
 
 President, Delia Distributing Inc · Freeport, Florida · [LinkedIn](https://www.linkedin.com/in/robert-mandler-148798149/) · [Watch the course on YouTube](https://www.youtube.com/watch?v=6Rn-jzPR6t4)
 
-**How I work.** I've spent my working life running real operations, from spray drones and air shows to a shop full of machines. That is what I bring to AI: I know what a finished job looks like, I write the standard it has to meet, and nothing ships until it does. Claude does the building. The judgment is mine. Each project's front page shows what has been proven and what has not.
+**How I work.** Three jobs stay with a person when AI does the building, and they are the three I do: I decide which problems are worth solving, I make the calls, and I deal with the people. I've spent my working life running real operations, from spray drones and air shows to a shop full of machines, so I know what a finished job looks like, and nothing ships until it gets there. Claude does the building. Each project's front page shows what has been proven and what has not.
 
 <table>
 <tr>
