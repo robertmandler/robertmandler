@@ -4,7 +4,7 @@ I use AI to build real things in a small shop: training films, circuit boards, a
 
 President, Delia Distributing Inc · Freeport, Florida · [LinkedIn](https://www.linkedin.com/in/robert-mandler-148798149/) · [Watch the course on YouTube](https://www.youtube.com/watch?v=6Rn-jzPR6t4)
 
-**How I work.** I set the goal, make the decisions and check the results. Claude writes the code. Every project below says so on its front page, along with what has been proven and what has not.
+**How I work.** I run AI the way a foreman runs a crew: I define the job, set the standard, inspect every result and send back what isn't right. Everything here was built with Claude under that direction, and each project's front page says what has been proven and what has not.
 
 <table>
 <tr>
