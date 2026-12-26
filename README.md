@@ -2,7 +2,7 @@
 
 I orchestrate AI agents to build real things in a small shop: training films, circuit boards, and tools that run every day.
 
-President, Delia Distributing Inc · Freeport, Florida · [LinkedIn](https://www.linkedin.com/in/robert-mandler-148798149/) · [Watch the course on YouTube](https://www.youtube.com/watch?v=6Rn-jzPR6t4)
+President, Delia Distributing Inc · Freeport, Florida · [LinkedIn](https://www.linkedin.com/in/robert-mandler-148798149/) · [Watch the course on YouTube](https://www.youtube.com/watch?v=KUaB4gYI_gE)
 
 **How I work.** AI builds fast. It can't tell you what is worth building, it doesn't know when it is wrong, and it can't look a customer in the eye. Those three jobs are mine.
 
